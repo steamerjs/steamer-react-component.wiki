@@ -21,9 +21,6 @@
     - `dist` [String] 生产上线目录
     - `example` [String] 例子
     - `test` [String] 测试目录
-    - `sprite` [String] 合图目录
-    - `distCdn` [String] 生产上线目录下的 `cdn` 资源，如 `js`, `css`, `img` 等资源
-    - `distWebserver` [String] 生产上线目录下的 `html`
 
 * `webpack.clean` [Boolean] 是否清理生成文件夹
 
