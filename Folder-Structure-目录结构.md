@@ -26,6 +26,9 @@ tools  -- 构建工具
 |——————server.js -- 开发环境服务器
 |——————template.js -- 模板生产执行命令
 |——————webpack.base.js -- webpack核心配置，用户较少关注
+|
+.babelrc 使用 babel 进行编译的配置
+package.json npm 相关发布配置
 ```
 
 ## 更改生产环境目录
