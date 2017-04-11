@@ -56,6 +56,6 @@ UI组件开发的时候，往往需要同时开发具体的 `demo` 供测试，�
     - 使用真实 dom 进行测试，会打开浏览器
     - 适用于 babel 和 webpack 两种编译方式
 
-### karma 使用注意
-编写单元测试时，请针对每个组件在`test/unit/specs`中编写对应的`[name].spec.js`
-steamer会自动运行Karma自有的webpack server并进行代码测试，测试结果会以mocha-reporter形式展现，代码覆盖率报告会在浏览器中自动打开
+使用 `jest` 的时候，可把用例放在 `test/unit/specs`， 并且文件格式应使用如 `[name].spec.js`。
+
+`karma` 能和 `jest` 共用以上的测试用用例（已经配置好），测试时会自动运行Karma自有的webpack server并进行代码测试，测试结果会以mocha-reporter形式展现，代码覆盖率报告会在浏览器中自动打开。
