@@ -5,16 +5,21 @@
 dist    -- 生产环境代码
 |
 example -- 例子
-|------ dev 开发环境代码
-|------ src 例子源码
+|------dev 开发环境代码
+|------src 例子源码
 |
 src     -- 源代码
 |      
 config -- 项目配置
 |------project.js -- 用户主要关注的项目配置，主要被webpack使用
 |------steamer.config.js -- 可由steamer生成，包括webserver, cdn, port, route等
-|      |
-|      |
+|
+test   -- 测试相关
+|------jest jest 测试用例
+|------karma karma 测试用例
+|------mock 测试用例模拟的数据
+|      
+|      
 tools  -- 构建工具
 |
 |——————script.js -- 开发，生产环境和karma的执行命令
