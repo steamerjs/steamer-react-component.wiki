@@ -1,0 +1,28 @@
+## 目录概况
+
+```javascript
+.steamer -- steamer配置
+dist    -- 生产环境代码
+|
+example -- 例子
+|------ dev 开发环境代码
+|------ src 例子源码
+|
+src     -- 源代码
+|      
+config -- 项目配置
+|------project.js -- 用户主要关注的项目配置，主要被webpack使用
+|------steamer.config.js -- 可由steamer生成，包括webserver, cdn, port, route等
+|      |
+|      |
+tools  -- 构建工具
+|
+|——————script.js -- 开发，生产环境和karma的执行命令
+|——————server.js -- 开发环境服务器
+|——————template.js -- 模板生产执行命令
+|——————webpack.base.js -- webpack核心配置，用户较少关注
+```
+
+## 更改生产环境目录
+
+默认设置将生产环境的代码，都成生到 `dist` 目录下。如果你想使用其它的路径，你可以分别修改 `config/project.js` 里的配置。
